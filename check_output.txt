@@ -1,0 +1,36 @@
+$ python3 -I -B submission/identities.py
+PASS D via fixed-radius linearization at arbitrary k
+PASS luminal response
+PASS Jacobian transport
+PASS radial acceleration
+PASS Xb
+PASS bracket u
+PASS bracket transverse
+PASS XQ
+PASS source
+PASS barrier slack
+PASS causal change
+PASS inverse
+PASS small-alpha bound
+PASS scale-invariant crossing
+All identities over rational functions; no sampling.
+
+$ python3 -I -B submission/shoot.py
+luminal equality
+0.80 0.55: u 0.126465138 t 0.106218400  Z-z +0.00000000  slopes 0.305214694 0.305214694
+0.80 0.15: u 0.259089962 t 0.069594900  Z-z -0.00000000  slopes 0.217882510 0.217882510
+0.80 0.00: u 0.317544321 t 0.000000000  Z-z -0.00000000  slopes 0.080423354 0.080423354
+linear soft
+0.30 0.55: u 0.093916327 t 0.032480381  Z-z +0.01000147  slopes 0.311947463 0.323134694
+0.30 0.15: u 0.184464439 t 0.019657792  Z-z +0.03914067  slopes 0.268324733 0.305462643
+0.30 0.00: u 0.221117238 t 0.000000000  Z-z +0.05652210  slopes 0.233874552 0.294079104
+nonlinear causal
+0.40 0.55: u 0.109648302 t 0.053914297  Z-z +0.00579973  slopes 0.310967591 0.317945444
+0.40 0.15: u 0.217933356 t 0.032596339  Z-z +0.01282171  slopes 0.265476891 0.285602726
+0.40 0.00: u 0.262367062 t 0.000000000  Z-z +0.01304662  slopes 0.227195981 0.259170325
+negative control k<1
+0.20 0.55: u 0.089403811 t 0.026436066  Z-z -0.00168870  slopes 0.326248349 0.324402240
+0.20 0.15: u 0.172686711 t 0.014449685  Z-z -0.00627615  slopes 0.315390710 0.310368998
+0.20 0.00: u 0.204849521 t 0.000000000  Z-z -0.00884180  slopes 0.309131245 0.302066836
+boundary control: stiff P=0.91, S=0.009648277
+boundary control: stiff P=0.94, S=-0.012187514
